@@ -1,0 +1,261 @@
+
+/* My Anime Tier List - Lab 07 */
+
+/* Whole website */
+body {
+    background-color: #111318;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Website title */
+header {
+    background-color: #23151b;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 4px solid #e64b55;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 36px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #f0a4aa;
+    margin-bottom: 0;
+}
+
+/* Menu */
+nav {
+    background-color: #1c2029;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 8px;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #ff7a83;
+    text-decoration: underline;
+}
+
+/* Page content */
+main {
+    background-color: #1c2029;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+    border: 1px solid #373b46;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #ff7a83;
+    border-left: 4px solid #e64b55;
+    padding-left: 12px;
+    margin-top: 25px;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* Tier list table */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 15px;
+}
+
+caption {
+    color: #ffb3b8;
+    font-weight: bold;
+    padding: 12px;
+}
+
+th, td {
+    border: 1px solid #555966;
+    padding: 14px 10px;
+    min-width: 110px;
+}
+
+thead {
+    background-color: #303541;
+    color: white;
+}
+
+/* Different colors for each rank */
+.s-tier {
+    background-color: #713039;
+}
+
+.a-tier {
+    background-color: #73502b;
+}
+
+.b-tier {
+    background-color: #345c48;
+}
+
+.c-tier {
+    background-color: #30536c;
+}
+
+.d-tier {
+    background-color: #55415d;
+}
+
+/* Make tier letters stand out */
+tbody th {
+    font-size: 25px;
+    color: white;
+}
+
+tbody tr:hover {
+    filter: brightness(1.2);
+}
+
+tfoot {
+    background-color: #303541;
+    font-style: italic;
+}
+
+/* Character pictures */
+table img {
+    display: block;
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    margin: 5px auto;
+    border-radius: 6px;
+    border: 2px solid #eeeeee;
+}
+
+/* Survey form */
+form {
+    background-color: #262b36;
+    padding: 25px;
+    border: 1px solid #444957;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px;
+    background-color: #f5f5f5;
+    color: #222222;
+    border: 1px solid #888888;
+    border-radius: 5px;
+    font: inherit;
+}
+
+fieldset {
+    border: 1px solid #777b88;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+legend {
+    color: #ffb3b8;
+    font-weight: bold;
+}
+
+fieldset label {
+    display: block;
+    margin: 10px 0;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #e64b55;
+}
+
+/* Buttons */
+button {
+    background-color: #b83e48;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px 5px 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover,
+button:focus {
+    background-color: #e64b55;
+}
+
+/* Keyboard navigation */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #ffcf70;
+    outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #171a21;
+    color: #cccccc;
+    padding: 18px;
+    border-top: 2px solid #b83e48;
+}
+
+/* Phone screen */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    main {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
